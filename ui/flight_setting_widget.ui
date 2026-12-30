@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FlightSettingWidget</class>
+ <widget class="QWidget" name="FlightSettingWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1180</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>FlightSettingWidget</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_root">
+   <item>
+    <widget class="QGroupBox" name="group_pid">
+     <property name="title">
+      <string>PID设置</string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_pid">
+      <item>
+       <widget class="QScrollArea" name="scroll_pid">
+        <property name="widgetResizable">
+         <bool>true</bool>
+        </property>
+        <widget class="QWidget" name="scrollAreaWidgetContents">
+         <layout class="QVBoxLayout" name="verticalLayout_pid_content">
+          <item>
+           <widget class="QWidget" name="widget_pid_table">
+            <layout class="QGridLayout" name="gridLayout_pid_table"/>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_pid_buttons">
+        <item><widget class="QPushButton" name="btn_read_pid"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>读 PID</string></property></widget></item>
+        <item><widget class="QPushButton" name="btn_write_pid"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>写 PID</string></property></widget></item>
+        <item><widget class="QPushButton" name="btn_reset_pid"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>重置 PID</string></property></widget></item>
+        <item><widget class="QPushButton" name="btn_clear_pid"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>清零</string></property></widget></item>
+        <item><widget class="QPushButton" name="btn_save_pid"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>保存</string></property></widget></item>
+        <item><spacer name="horizontalSpacer_pid"><property name="orientation"><enum>Qt.Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_bottom">
+     <item>
+      <widget class="QGroupBox" name="group_flight_mode">
+       <property name="title">
+        <string>飞行模式</string>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_flight_mode">
+       <item>
+         <widget class="QWidget" name="widget_aux_mode">
+          <layout class="QGridLayout" name="gridLayout_aux_mode"/>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_flight_mode_buttons">
+          <item>
+           <widget class="QPushButton" name="btn_read_fly_mode">
+            <property name="minimumSize">
+             <size>
+              <width>110</width>
+              <height>48</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>读取模式</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_write_fly_mode">
+            <property name="minimumSize">
+             <size>
+              <width>110</width>
+              <height>48</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>写入模式</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_flight_mode">
+            <property name="orientation">
+             <enum>Qt.Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="group_calibration">
+       <property name="title">
+        <string>传感器校准</string>
+       </property>
+       <layout class="QGridLayout" name="gridLayout_calibration">
+        <item row="0" column="0"><widget class="QPushButton" name="btn_calib_gyro"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>陀螺仪校准</string></property></widget></item>
+        <item row="0" column="1"><widget class="QPushButton" name="btn_calib_acc"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>加速度校准</string></property></widget></item>
+        <item row="1" column="0"><widget class="QPushButton" name="btn_calib_mag"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>罗盘校准</string></property></widget></item>
+        <item row="1" column="1"><widget class="QPushButton" name="btn_calib_level"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>6面校准</string></property></widget></item>
+        <item row="2" column="0"><widget class="QPushButton" name="btn_calib_baro"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>气压计校准</string></property></widget></item>
+        <item row="2" column="1"><widget class="QPushButton" name="btn_calib_inertial"><property name="minimumSize"><size><width>110</width><height>48</height></size></property><property name="text"><string>惯性校准</string></property></widget></item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="group_other_param">
+       <property name="title">
+        <string>其他参数</string>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_other_param">
+        <item>
+         <layout class="QFormLayout" name="formLayout_other_param">
+          <item row="0" column="0"><widget class="QLabel" name="lab_param_name_text"><property name="text"><string>参数名称</string></property></widget></item>
+          <item row="0" column="1"><widget class="QComboBox" name="cb_param_name"/></item>
+          <item row="1" column="0"><widget class="QLabel" name="lab_param_index_text"><property name="text"><string>参数序号</string></property></widget></item>
+          <item row="1" column="1"><widget class="QSpinBox" name="sb_param_index"><property name="maximum"><number>255</number></property></widget></item>
+          <item row="2" column="0"><widget class="QLabel" name="lab_param_value_text"><property name="text"><string>参数值</string></property></widget></item>
+          <item row="2" column="1"><widget class="QDoubleSpinBox" name="sb_param_value"><property name="decimals"><number>3</number></property><property name="maximum"><double>999999.000000000000000</double></property><property name="minimum"><double>-999999.000000000000000</double></property></widget></item>
+         </layout>
+        </item>
+        <item><widget class="QTextEdit" name="edit_param_desc"><property name="readOnly"><bool>true</bool></property></widget></item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_other_param_buttons">
+          <item><widget class="QPushButton" name="btn_read_param"><property name="text"><string>读取</string></property></widget></item>
+          <item><widget class="QPushButton" name="btn_write_param"><property name="text"><string>写入</string></property></widget></item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="group_log">
+     <property name="title">
+      <string>操作日志</string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_log">
+      <item><widget class="QTextEdit" name="edit_log"><property name="readOnly"><bool>true</bool></property></widget></item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

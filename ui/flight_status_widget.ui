@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FlightStatusWidget</class>
+ <widget class="QWidget" name="FlightStatusWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1180</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>FlightStatusWidget</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_root">
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_top">
+     <item>
+      <widget class="QGroupBox" name="group_3d">
+       <property name="title">
+        <string>3D显示</string>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_3d">
+        <item>
+         <widget class="QLabel" name="lab_3d_placeholder">
+          <property name="minimumSize">
+           <size>
+            <width>520</width>
+            <height>300</height>
+           </size>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame.Box</enum>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+          <property name="text">
+           <string>3D显示区域</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="group_compass">
+       <property name="title">
+        <string>罗盘显示</string>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_compass">
+        <item>
+         <widget class="QLabel" name="lab_compass_placeholder">
+          <property name="minimumSize">
+           <size>
+            <width>300</width>
+            <height>300</height>
+           </size>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame.Box</enum>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+          <property name="text">
+           <string>罗盘显示区域</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_bottom">
+     <item>
+      <widget class="QGroupBox" name="group_status">
+       <property name="title">
+        <string>飞控状态</string>
+       </property>
+       <layout class="QGridLayout" name="gridLayout_status">
+        <item row="0" column="0">
+         <widget class="QLabel" name="lab_flight_mode_title">
+          <property name="text">
+           <string>飞行模式</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QLabel" name="lab_lock_state_title">
+          <property name="text">
+           <string>锁定状态</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="2">
+         <widget class="QLabel" name="lab_gps_state_title">
+          <property name="text">
+           <string>GPS状态</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="0">
+         <widget class="QLabel" name="lab_flight_mode_value">
+          <property name="text">
+           <string>未知</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QLabel" name="lab_lock_state_value">
+          <property name="text">
+           <string>锁定</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="2">
+         <widget class="QLabel" name="lab_gps_state_value">
+          <property name="text">
+           <string>NO</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="0">
+         <widget class="QLabel" name="lab_altitude_title">
+          <property name="text">
+           <string>高度</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="1">
+         <widget class="QLabel" name="lab_h_speed_title">
+          <property name="text">
+           <string>水平速度</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="2">
+         <widget class="QLabel" name="lab_v_speed_title">
+          <property name="text">
+           <string>垂直速度</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="0">
+         <widget class="QLabel" name="lab_altitude_value">
+          <property name="text">
+           <string>0.0</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="1">
+         <widget class="QLabel" name="lab_h_speed_value">
+          <property name="text">
+           <string>0.0</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="3" column="2">
+         <widget class="QLabel" name="lab_v_speed_value">
+          <property name="text">
+           <string>0.0</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="4" column="0">
+         <widget class="QLabel" name="lab_roll_title">
+          <property name="text">
+           <string>ROL</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="4" column="1">
+         <widget class="QLabel" name="lab_pitch_title">
+          <property name="text">
+           <string>PIT</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="4" column="2">
+         <widget class="QLabel" name="lab_yaw_title">
+          <property name="text">
+           <string>YAW</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="5" column="0">
+         <widget class="QLabel" name="lab_roll_value">
+          <property name="text">
+           <string>0.0</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="5" column="1">
+         <widget class="QLabel" name="lab_pitch_value">
+          <property name="text">
+           <string>0.0</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="5" column="2">
+         <widget class="QLabel" name="lab_yaw_value">
+          <property name="text">
+           <string>0.0</string>
+          </property>
+          <property name="alignment">
+           <set>Qt.AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="group_wave">
+       <property name="title">
+        <string>状态波形</string>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_wave">
+        <item>
+         <widget class="QTextEdit" name="edit_wave_log">
+          <property name="readOnly">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="group_receiver">
+       <property name="title">
+        <string>接收机</string>
+       </property>
+       <layout class="QGridLayout" name="gridLayout_receiver">
+        <item row="0" column="0"><widget class="QLabel" name="lab_thr_text"><property name="text"><string>THR</string></property></widget></item>
+        <item row="0" column="1"><widget class="QProgressBar" name="bar_thr"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="0" column="2"><widget class="QLabel" name="lab_thr_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="1" column="0"><widget class="QLabel" name="lab_yaw_rc_text"><property name="text"><string>YAW</string></property></widget></item>
+        <item row="1" column="1"><widget class="QProgressBar" name="bar_yaw"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="1" column="2"><widget class="QLabel" name="lab_yaw_rc_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="2" column="0"><widget class="QLabel" name="lab_roll_rc_text"><property name="text"><string>ROL</string></property></widget></item>
+        <item row="2" column="1"><widget class="QProgressBar" name="bar_roll"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="2" column="2"><widget class="QLabel" name="lab_roll_rc_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="3" column="0"><widget class="QLabel" name="lab_pitch_rc_text"><property name="text"><string>PIT</string></property></widget></item>
+        <item row="3" column="1"><widget class="QProgressBar" name="bar_pitch"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="3" column="2"><widget class="QLabel" name="lab_pitch_rc_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="4" column="0"><widget class="QLabel" name="lab_aux1_text"><property name="text"><string>AUX1</string></property></widget></item>
+        <item row="4" column="1"><widget class="QProgressBar" name="bar_aux1"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="4" column="2"><widget class="QLabel" name="lab_aux1_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="5" column="0"><widget class="QLabel" name="lab_aux2_text"><property name="text"><string>AUX2</string></property></widget></item>
+        <item row="5" column="1"><widget class="QProgressBar" name="bar_aux2"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="5" column="2"><widget class="QLabel" name="lab_aux2_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="6" column="0"><widget class="QLabel" name="lab_aux3_text"><property name="text"><string>AUX3</string></property></widget></item>
+        <item row="6" column="1"><widget class="QProgressBar" name="bar_aux3"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="6" column="2"><widget class="QLabel" name="lab_aux3_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="7" column="0"><widget class="QLabel" name="lab_aux4_text"><property name="text"><string>AUX4</string></property></widget></item>
+        <item row="7" column="1"><widget class="QProgressBar" name="bar_aux4"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="7" column="2"><widget class="QLabel" name="lab_aux4_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="8" column="0"><widget class="QLabel" name="lab_aux5_text"><property name="text"><string>AUX5</string></property></widget></item>
+        <item row="8" column="1"><widget class="QProgressBar" name="bar_aux5"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="8" column="2"><widget class="QLabel" name="lab_aux5_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="9" column="0"><widget class="QLabel" name="lab_aux6_text"><property name="text"><string>AUX6</string></property></widget></item>
+        <item row="9" column="1"><widget class="QProgressBar" name="bar_aux6"><property name="maximum"><number>2000</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+        <item row="9" column="2"><widget class="QLabel" name="lab_aux6_value"><property name="text"><string>0</string></property></widget></item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="group_sensor">
+       <property name="title">
+        <string>传感器数据</string>
+       </property>
+       <layout class="QGridLayout" name="gridLayout_sensor">
+        <item row="0" column="0"><widget class="QLabel" name="lab_acc_x_text"><property name="text"><string>ACC-X</string></property></widget></item>
+        <item row="0" column="1"><widget class="QLabel" name="lab_acc_x_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="1" column="0"><widget class="QLabel" name="lab_acc_y_text"><property name="text"><string>ACC-Y</string></property></widget></item>
+        <item row="1" column="1"><widget class="QLabel" name="lab_acc_y_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="2" column="0"><widget class="QLabel" name="lab_acc_z_text"><property name="text"><string>ACC-Z</string></property></widget></item>
+        <item row="2" column="1"><widget class="QLabel" name="lab_acc_z_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="3" column="0"><widget class="QLabel" name="lab_gyr_x_text"><property name="text"><string>GYR-X</string></property></widget></item>
+        <item row="3" column="1"><widget class="QLabel" name="lab_gyr_x_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="4" column="0"><widget class="QLabel" name="lab_gyr_y_text"><property name="text"><string>GYR-Y</string></property></widget></item>
+        <item row="4" column="1"><widget class="QLabel" name="lab_gyr_y_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="5" column="0"><widget class="QLabel" name="lab_gyr_z_text"><property name="text"><string>GYR-Z</string></property></widget></item>
+        <item row="5" column="1"><widget class="QLabel" name="lab_gyr_z_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="6" column="0"><widget class="QLabel" name="lab_mag_x_text"><property name="text"><string>MAG-X</string></property></widget></item>
+        <item row="6" column="1"><widget class="QLabel" name="lab_mag_x_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="7" column="0"><widget class="QLabel" name="lab_mag_y_text"><property name="text"><string>MAG-Y</string></property></widget></item>
+        <item row="7" column="1"><widget class="QLabel" name="lab_mag_y_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="8" column="0"><widget class="QLabel" name="lab_mag_z_text"><property name="text"><string>MAG-Z</string></property></widget></item>
+        <item row="8" column="1"><widget class="QLabel" name="lab_mag_z_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="0" column="2"><widget class="QLabel" name="lab_baro_text"><property name="text"><string>气压高度</string></property></widget></item>
+        <item row="0" column="3"><widget class="QLabel" name="lab_baro_value"><property name="text"><string>0.00</string></property></widget></item>
+        <item row="1" column="2"><widget class="QLabel" name="lab_ultra_text"><property name="text"><string>超声高度</string></property></widget></item>
+        <item row="1" column="3"><widget class="QLabel" name="lab_ultra_value"><property name="text"><string>0.00</string></property></widget></item>
+        <item row="2" column="2"><widget class="QLabel" name="lab_speed_x_text"><property name="text"><string>速度-X</string></property></widget></item>
+        <item row="2" column="3"><widget class="QLabel" name="lab_speed_x_value"><property name="text"><string>0.00</string></property></widget></item>
+        <item row="3" column="2"><widget class="QLabel" name="lab_speed_y_text"><property name="text"><string>速度-Y</string></property></widget></item>
+        <item row="3" column="3"><widget class="QLabel" name="lab_speed_y_value"><property name="text"><string>0.00</string></property></widget></item>
+        <item row="4" column="2"><widget class="QLabel" name="lab_speed_z_text"><property name="text"><string>速度-Z</string></property></widget></item>
+        <item row="4" column="3"><widget class="QLabel" name="lab_speed_z_value"><property name="text"><string>0.00</string></property></widget></item>
+        <item row="5" column="2"><widget class="QLabel" name="lab_voltage_text"><property name="text"><string>电压</string></property></widget></item>
+        <item row="5" column="3"><widget class="QLabel" name="lab_voltage_value"><property name="text"><string>0.00</string></property></widget></item>
+        <item row="6" column="2"><widget class="QLabel" name="lab_current_text"><property name="text"><string>电流</string></property></widget></item>
+        <item row="6" column="3"><widget class="QLabel" name="lab_current_value"><property name="text"><string>0.00</string></property></widget></item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="group_gps">
+       <property name="title">
+        <string>GPS信息</string>
+       </property>
+       <layout class="QFormLayout" name="formLayout_gps">
+        <item row="0" column="0"><widget class="QLabel" name="lab_longitude_text"><property name="text"><string>经度</string></property></widget></item>
+        <item row="0" column="1"><widget class="QLabel" name="lab_longitude_value"><property name="text"><string>0.000000000000</string></property></widget></item>
+        <item row="1" column="0"><widget class="QLabel" name="lab_latitude_text"><property name="text"><string>纬度</string></property></widget></item>
+        <item row="1" column="1"><widget class="QLabel" name="lab_latitude_value"><property name="text"><string>0.000000000000</string></property></widget></item>
+        <item row="2" column="0"><widget class="QLabel" name="lab_position_state_text"><property name="text"><string>定位状态</string></property></widget></item>
+        <item row="2" column="1"><widget class="QLabel" name="lab_position_state_value"><property name="text"><string>NO FIX</string></property></widget></item>
+        <item row="3" column="0"><widget class="QLabel" name="lab_satellite_text"><property name="text"><string>卫星数量</string></property></widget></item>
+        <item row="3" column="1"><widget class="QLabel" name="lab_satellite_value"><property name="text"><string>0</string></property></widget></item>
+        <item row="4" column="0"><widget class="QLabel" name="lab_home_yaw_text"><property name="text"><string>回航角</string></property></widget></item>
+        <item row="4" column="1"><widget class="QLabel" name="lab_home_yaw_value"><property name="text"><string>0.00</string></property></widget></item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
